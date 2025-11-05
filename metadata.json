@@ -1,0 +1,5 @@
+{
+  "name": "InfoHub",
+  "description": "An all-in-one dashboard to get the latest weather information, convert currencies, and receive a dose of motivation with a quote generator.",
+  "requestFramePermissions": []
+}
